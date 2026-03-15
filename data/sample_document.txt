@@ -1,0 +1,7 @@
+Artificial Intelligence raises several ethical concerns.
+
+One major issue is algorithmic bias, where AI systems may produce unfair outcomes.
+
+Another concern is lack of transparency, as many AI models operate as black boxes.
+
+Privacy risks also exist when AI systems process large amounts of personal data.

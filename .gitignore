@@ -1,0 +1,6 @@
+API Key.txt
+venv/
+.env
+__pycache__/
+vector_index/
+*.pyc
